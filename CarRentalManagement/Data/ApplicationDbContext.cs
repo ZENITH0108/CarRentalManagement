@@ -10,7 +10,7 @@ namespace CarRentalManagement.Data
         public DbSet<CarRentalManagement.Data.Domain.Booking> Booking { get; set; } = default!;
         public DbSet<CarRentalManagement.Data.Domain.Vehicle> Vehicle { get; set; } = default!;
         public DbSet<CarRentalManagement.Data.Domain.Colour> Colour { get; set; } = default!;
-        public DbSet<CarRentalManagement.Data.Domain.Model> Model { get; set; } = default!;
+        public new DbSet<CarRentalManagement.Data.Domain.Model> Model { get; set; } = default!;
         public DbSet<CarRentalManagement.Data.Domain.Make> Make { get; set; } = default!;
 
         protected override void OnModelCreating(ModelBuilder builder)
